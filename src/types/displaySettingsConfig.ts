@@ -48,4 +48,7 @@ export type DisplaySettingsConfig = {
 
 	// 樱花特效开关
 	sakuraSwitchable: boolean;
+
+	// 下雪特效开关
+	snowSwitchable: boolean;
 };

@@ -6,26 +6,25 @@ const SITE_LANG = "zh_CN";
 
 export const siteConfig: SiteConfig = {
 	// 站点标题
-	title: "我的博客",
+	title: "Justin 的博客",
 
 	// 站点副标题
-	subtitle: "我的博客",
+	subtitle: "记录折腾与思考",
 
 	// 站点 URL
 	site_url: "https://jil.dpdns.org",
 
 	// 站点描述
 	description:
-		"第一个网站",
+		"个人博客，记录技术折腾、日常思考和一些还没想明白的事。",
 
 	// 站点关键词
 	keywords: [
-		"标题",
-		"Fuwari",
-		"Astro",
-		"ACGN",
-		"博客",
+		"个人博客",
 		"技术博客",
+		"折腾",
+		"随笔",
+		"Astro",
 		"静态博客",
 	],
 

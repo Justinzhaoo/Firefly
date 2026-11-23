@@ -30,10 +30,24 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 	 * mobile: ["assets/images/MobileWallpaper/m1.avif", "assets/images/MobileWallpaper/m2.avif"],
 	 */
 	src: {
-		// 桌面背景图片（风景随机API）
-		desktop: "https://tu.ltyuanfang.cn/api/fengjing.php",
-		// 移动背景图片（风景随机API）
-		mobile: "https://tu.ltyuanfang.cn/api/fengjing.php",
+		// 桌面背景图片（本地图片，构建时自动压缩，每次刷新随机一张）
+		desktop: [
+			"assets/images/DesktopWallpaper/d1.avif",
+			"assets/images/DesktopWallpaper/d2.avif",
+			"assets/images/DesktopWallpaper/d3.avif",
+			"assets/images/DesktopWallpaper/d4.avif",
+			"assets/images/DesktopWallpaper/d5.avif",
+			"assets/images/DesktopWallpaper/d6.avif",
+		],
+		// 移动背景图片（本地图片，构建时自动压缩，每次刷新随机一张）
+		mobile: [
+			"assets/images/MobileWallpaper/m1.avif",
+			"assets/images/MobileWallpaper/m2.avif",
+			"assets/images/MobileWallpaper/m3.avif",
+			"assets/images/MobileWallpaper/m4.avif",
+			"assets/images/MobileWallpaper/m5.avif",
+			"assets/images/MobileWallpaper/m6.avif",
+		],
 		// 背景视频播放地址（已关闭视频播放）
 		playerUrl: "",
 	},

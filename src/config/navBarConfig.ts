@@ -56,8 +56,8 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 			// 动态
 			LinkPresets.Dynamic,
 
-			// 相册
-			LinkPresets.Gallery,
+			// 相册（暂无图片，如需启用取消注释即可）
+			// LinkPresets.Gallery,
 
 			// 追番（已隐藏，如需恢复取消注释即可）
 			// LinkPresets.Anime,
