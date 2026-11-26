@@ -1,0 +1,20 @@
+/* 衬线标题：中文博客的"诗意"大半来自标题与正文的字体对比，
+   这里只给横幅主标题和文章标题换衬线，正文、导航、按钮保持无衬线，
+   避免整站变成"paper"。字体栈优先用系统自带的宋体族，不额外下载字体文件。 */
+.banner-title,
+.custom-md h1,
+.custom-md h2,
+.custom-md h3,
+.custom-md h4 {
+  font-family:
+    "Songti SC", "Noto Serif SC", "Source Han Serif SC", "SimSun", "STSong",
+    Georgia, "Times New Roman", serif;
+  letter-spacing: 0.02em;
+  font-weight: 600;
+}
+
+/* 横幅副标题加一点字距，整段更松弛 */
+.banner-subtitle {
+  letter-spacing: 0.08em;
+  font-weight: 300;
+}
